@@ -1,0 +1,14 @@
+
+name: my-conda-env
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - scikit-learn
+  - numpy
+  - pandas
+  - scipy
+  - joblib
+  - pip
