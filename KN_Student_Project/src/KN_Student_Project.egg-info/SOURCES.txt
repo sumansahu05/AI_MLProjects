@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+setup.py
+src/KN_Student_Project.egg-info/PKG-INFO
+src/KN_Student_Project.egg-info/SOURCES.txt
+src/KN_Student_Project.egg-info/dependency_links.txt
+src/KN_Student_Project.egg-info/requires.txt
+src/KN_Student_Project.egg-info/top_level.txt
+src/components/__init__.py
+src/components/data_ingestion.py
+src/components/data_transformation.py
+src/components/model_trainer.py
+src/pipeline/__init__.py
+src/pipeline/predict_pipeline.py
+src/pipeline/train_pipeline.py
