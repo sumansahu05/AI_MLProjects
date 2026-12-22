@@ -28,5 +28,5 @@ setup(
     author='Utkarsh Gaikwad',
     author_email='gaikwadujg@gmail.com',
     packages = find_packages(),
-    install_requires = get_requirements('requirements.txt')
+    install_requires = get_requirements('Studentmlprojectregression-main/requirements.txt')
 )
